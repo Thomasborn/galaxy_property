@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import 'flowbite/dist/flowbite.css';
+
+.btn {
+    @apply font-medium rounded-lg text-sm px-5 py-2.5 text-center;
+}
